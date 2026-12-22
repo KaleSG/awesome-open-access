@@ -4,11 +4,8 @@
 ## Table of Contents
 
 [What is this repository?]
-
 [Why does this repository exist?]
-
     [A little bit of history]
-    
     [Where we are now]
 
 ### What is this Repository?
