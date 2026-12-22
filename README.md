@@ -4,17 +4,18 @@
 ## Table of Contents
 
 * [What is this repository?](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
+    * [How this repository is organized](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
 * [Why does this repository exist?](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
     * [A little bit of history](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
     * [Where we are now](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
 
-### What is this Repository?
+## What is this Repository?
 "Expert" resources, as per this repository, is defined as resources primarily used, vetted, and referenced by academic and industry experts for the purposes of furthering research and work in their respective fields.
 
-#### How this Repository is Organized
+### How this Repository is Organized
 As per the table of 
 
-### Why does this Repository Exist?
+## Why does this Repository Exist?
 This list was created to solve a particular issue caused by the introduction of search engines to the World Wide Web:
 
 #### A Little bit of History
