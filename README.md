@@ -1,10 +1,10 @@
 # Awesome Open Access
 > A curated list of awesome expert resources for Students, Professionals, and Learners 
 
-##### What is this Repository?
+### What is this Repository?
 "Expert" resources, as per this repository, is defined as resources primarily used, vetted, and referenced by academic and industry experts for the purposes of furthering research and work in their respective fields.
 
-##### Why does this Repository Exist?
+### Why does this Repository Exist?
 This list was created to solve a particular issue caused by the introduction of search engines to the World Wide Web:
 
 Prior to the existence of monolithic search engines (e.g Google, Bing) or, more recently, Large Language Models (e.g eChatGPT, Claude), users of the internet learned about and accessed websites primarily by word of mouth.
