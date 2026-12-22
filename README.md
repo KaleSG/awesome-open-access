@@ -28,4 +28,4 @@ A typical internet user, in the past, had to already know that a website existed
 #### Where we are Now
 The creation of search engines gave the world an unbelievably easy path to collective knowledge, but at the same time, took the ability to find and create public knowledge away from us as a whole. The concept of searching through forums and chat rooms to find what you're looking for is foreign to new age internet users. This is no fault of their own, though, as corporations have made it so easy to not have to learn this skill that many don't even realize it was a skill that existed in the first place.
 
-It's common to hear the saying "you can learn anything on the internet". There is some real-world truth to this, but its also not as easy as people make it seem. True, expertise knowledge is found through 
+It's common to hear the saying "you can learn anything on the internet". There is some real-world truth to this, but its also not as easy as people make it seem. True, expertise knowledge is found through learning from experts, or creating that knowledge yourself *(which you should share with other people)*.
