@@ -3,8 +3,7 @@
 
 ## Table of Contents
 
-[What is this repository?](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
-
+[What is this repository?](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)\
 [Why does this repository exist?](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
 * [A little bit of history](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
 * [Where we are now](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
