@@ -2,15 +2,19 @@
 > A curated list of awesome expert resources for Students, Professionals, and Learners 
 
 ## Table of Contents
+
 [What is this repository?]
+
 [Why does this repository exist?]
+
     [A little bit of history]
+    
     [Where we are now]
 
 ### What is this Repository?
 "Expert" resources, as per this repository, is defined as resources primarily used, vetted, and referenced by academic and industry experts for the purposes of furthering research and work in their respective fields.
 
-**How this Repository is Organized**
+#### How this Repository is Organized**
 As per the table of 
 
 ### Why does this Repository Exist?
