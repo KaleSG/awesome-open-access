@@ -7,7 +7,9 @@
     * [Science, technology, engineering, and mathematics (STEM)](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
         * [Natural Sciences](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
         * [Formal Sciences](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
+            * Mathematics
         * [Technology & Engineering](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
+            * Electrical Engineering
 
 ## What is this Repository?
 **What this repository provides**\

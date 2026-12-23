@@ -20,4 +20,4 @@ It's common to hear the saying "you can learn anything on the internet". There i
 #### The actual goal of this repository
 The purposes of this repository is to revive how the internet used to be navigated in the form of a monolithic, open-access repository so that anyone can learn anything they want at no cost. Education was always free; but those with the most monetary influence have taken away the general populous' ability to learn freely. 
 
-My goal of creating this repository is to curate only the highest-quality and relevant resources so that anyone can experience the internet without being forced to be a product or consume AI slop.
+My goal of creating this repository is to curate only the highest-quality and relevant resources so that anyone can experience the learning capable on the internet without being forced to be a product or consume AI slop.
