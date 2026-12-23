@@ -3,9 +3,6 @@
 
 ## Table of Contents\
 * [What is this repository?](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
-    * [How this repository is organized](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
-    * [A little bit of history](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
-    * [Where we are now](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
 * [Expert resources by category](https://github.com/KaleSG/awesome-open-access#expert-resources-by-category)
     * [Science, technology, engineering, and mathematics (STEM)](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
         * [Natural Sciences](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
@@ -31,12 +28,12 @@ Click here if you're interested in [why this repository exists](explanations/rea
 
 ### Formal Sciences
 * Mathematics
-    * [rossant/awesome-math](https://github.com/rossant/awesome-math) (1.7k,17.4k, 73) - A curated list of awesome mathematics resources
+    * [rossant/awesome-math](https://github.com/rossant/awesome-math) (1.7k, 17.4k, 73) - A curated list of awesome mathematics resources
 
 ### Technology & Engineering
 * Electrical Engineering
-    * [kitspace/awesome-electronics](https://github.com/kitspace/awesome-electronics) (570,8.5k) - A curated list of awesome resources for Electronic Engineers and hobbyists 
-    * [mabdulre9/electrical-engineering](https://github.com/mabdulre9/electrical-engineering) (46,679,1)- A curated list of free electrical engineering courses from universities and institutes including MIT, Harvard, Stanford, Yale, the IITs (via NPTEL), Georgia Tech, NYU, UMass, Beijing Jiaotong University, and Cisco etc.
+    * [kitspace/awesome-electronics](https://github.com/kitspace/awesome-electronics) (570,8.5k, 53) - A curated list of awesome resources for Electronic Engineers and hobbyists 
+    * [mabdulre9/electrical-engineering](https://github.com/mabdulre9/electrical-engineering) (46, 679, 1)- A curated list of free electrical engineering courses from universities and institutes including MIT, Harvard, Stanford, Yale, the IITs (via NPTEL), Georgia Tech, NYU, UMass, Beijing Jiaotong University, and Cisco etc.
 
 ## Humanities
 
