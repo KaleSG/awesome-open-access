@@ -29,7 +29,7 @@ Click here if you're interested in [why this repository exists](explanations/rea
 * Theoretical Physics
     * [davidtong.org/teaching](https://davidtong.org/teaching/) - A collection of lecture notes, problem sheets, and other material for courses in theoretical physics from undergraduate to advanced graduate topics taught by David Tong, Professor of Theoretical Physics at University of Cambridge.
         * Topics: Classical Mechanics, Electromagnetism, Fluid Mechanics, Statistical Physics, Condensed Matter Physics (Solid State), Quantum Mechanics, Quantum Field Theory, Gravitation and Cosmololy, Particle Physics, String Theory, Super Symmetry
-        * [davidtong.org.zip] 
+        * [davidtong.org.zip](site-archive/physics/davidtong.org.zip) (archive)
 
 ### Formal Sciences
 * Mathematics
