@@ -32,7 +32,7 @@ Click here if you're interested in [why this repository exists](explanations/rea
 
 ### Technology & Engineering
 * Electrical Engineering
-    * [kitspace/awesome-electronics](https://github.com/kitspace/awesome-electronics) (570,8.5k, 53) - A curated list of awesome resources for Electronic Engineers and hobbyists 
+    * [kitspace/awesome-electronics](https://github.com/kitspace/awesome-electronics) (570, 8.5k, 53) - A curated list of awesome resources for Electronic Engineers and hobbyists 
     * [mabdulre9/electrical-engineering](https://github.com/mabdulre9/electrical-engineering) (46, 679, 1)- A curated list of free electrical engineering courses from universities and institutes including MIT, Harvard, Stanford, Yale, the IITs (via NPTEL), Georgia Tech, NYU, UMass, Beijing Jiaotong University, and Cisco etc.
 
 ## Humanities
