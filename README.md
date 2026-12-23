@@ -1,12 +1,13 @@
 # Awesome Open Access
 > A curated list of awesome expert resource repositories for Students, Professionals, and Learners 
 
-## Table of Contents\
+## Table of Contents
 * [What is this repository?](https://github.com/KaleSG/awesome-open-access#why-does-this-repository-exist)
 * [Expert resources by category](https://github.com/KaleSG/awesome-open-access#expert-resources-by-category)
     * [Science, technology, engineering, and mathematics (STEM)](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
         * [Natural Sciences](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
-        * [Formal Sciences](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
+            * Theoretical Physics
+        * [Formal Sciences](https://github.com/KaleSG/https://davidtong.org/teaching/awesome-open-access#science-technology-engineering-and-mathematics-stem)
             * Mathematics
         * [Technology & Engineering](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
             * Electrical Engineering
@@ -14,7 +15,7 @@
 ## What is this Repository?
 **What this repository provides**\
 This repository provides an organized collection of living website/link indexes of free/accessible topical resources on various fields in
-academia and industry, curated by curious people who found them to be the most helpful/useful. It is intended to be used as a gateway/doorway to resources and references that are vetted and filtered for quality and accuracy. So that you can find what you're looking for, without the slop.
+academia and industry, curated to be the most helpful/useful. It is intended to be used as a gateway/doorway to resources and references that are vetted and filtered for quality and accuracy. So that you can find what you're looking for, without the slop.
 
 Click here if you're interested in [why this repository exists](explanations/reason_for_creation.md)
 
@@ -25,6 +26,10 @@ Click here if you're interested in [why this repository exists](explanations/rea
 ## Science, Technology, Engineering, and Mathematics (STEM)
 
 ### Natural Sciences
+* Theoretical Physics
+    * [davidtong.org/teaching](https://davidtong.org/teaching/) - A collection of lecture notes, problem sheets, and other material for courses in theoretical physics from undergraduate to advanced graduate topics taught by David Tong, Professor of Theoretical Physics at University of Cambridge.
+        * Topics: Classical Mechanics, Electromagnetism, Fluid Mechanics, Statistical Physics, Condensed Matter Physics (Solid State), Quantum Mechanics, Quantum Field Theory, Gravitation and Cosmololy, Particle Physics, String Theory, Super Symmetry
+        * [davidtong.org.zip] 
 
 ### Formal Sciences
 * Mathematics
