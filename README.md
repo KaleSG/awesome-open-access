@@ -20,8 +20,6 @@ academia and industry, curated to be the most helpful/useful. It is intended to 
 Click here if you're interested in [why this repository exists](explanations/reason_for_creation.md)
 
 # Expert Resources by Category
-> links are formatted as:
-> 'list-name (f,s,c) - description'; where f = # forks; s = # stars, c = # contributors [when applicable]
 
 ## Science, Technology, Engineering, and Mathematics (STEM)
 
