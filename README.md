@@ -7,7 +7,7 @@
     * [Science, technology, engineering, and mathematics (STEM)](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
         * [Natural Sciences](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
             * Theoretical Physics
-        * [Formal Sciences](https://github.com/KaleSG/https://davidtong.org/teaching/awesome-open-access#science-technology-engineering-and-mathematics-stem)
+        * [Formal Sciences](https://github.com/KaleSG/awesome-open-access#formal-sciences)
             * Mathematics
         * [Technology & Engineering](https://github.com/KaleSG/awesome-open-access#science-technology-engineering-and-mathematics-stem)
             * Electrical Engineering
@@ -27,7 +27,11 @@ Click here if you're interested in [why this repository exists](explanations/rea
 * Theoretical Physics
     * [davidtong.org/teaching](https://davidtong.org/teaching/) - A collection of lecture notes, problem sheets, and other material for courses in theoretical physics from undergraduate to advanced graduate topics taught by David Tong, Professor of Theoretical Physics at University of Cambridge.
         * Topics: Classical Mechanics, Electromagnetism, Fluid Mechanics, Statistical Physics, Condensed Matter Physics (Solid State), Quantum Mechanics, Quantum Field Theory, Gravitation and Cosmololy, Particle Physics, String Theory, Super Symmetry
-        * [davidtong.org.zip](site-archive/physics/davidtong.org.zip) (archive)
+    * [The Feynman Lectures on Phyiscs](https://www.feynmanlectures.caltech.edu/) - The complete up-to-date set of the Feynman lectures on physics.
+        * Topics: Mechanics, Radiation, Heat, Electromagnetism, Matter, Quantum Mechanics
+    * [The Meaning of Relativity](https://lectures.princeton.edu/sites/g/files/toruqf296/files/2020-08/_Albert_Einstein__Brian_Greene__The_meaning_of_rel_BookZZ.org_.pdf) - The Stafford Little Lectures in May 1921 written by Albert Einstein, fifth edition. 
+        * Topics: Space and Time in Pre-Relativity Physics, Theory of Special Relativity, General Theory of Relativity, Relativistic Theory of the Non-Symmetric Field.
+        * [the_meaning_of_relativity_5th_ed_Albert_einstein.pdf](site-archive/physics/the_meaning_of_relativity_5th_ed_Albert_einstein.pdf) (archive)
 
 ### Formal Sciences
 * Mathematics
