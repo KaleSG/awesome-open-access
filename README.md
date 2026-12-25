@@ -31,7 +31,6 @@ Click here if you're interested in [why this repository exists](explanations/rea
         * Topics: Mechanics, Radiation, Heat, Electromagnetism, Matter, Quantum Mechanics
     * [The Meaning of Relativity](https://lectures.princeton.edu/sites/g/files/toruqf296/files/2020-08/_Albert_Einstein__Brian_Greene__The_meaning_of_rel_BookZZ.org_.pdf) - The Stafford Little Lectures in May 1921 written by Albert Einstein, fifth edition. 
         * Topics: Space and Time in Pre-Relativity Physics, Theory of Special Relativity, General Theory of Relativity, Relativistic Theory of the Non-Symmetric Field.
-        * [the_meaning_of_relativity_5th_ed_Albert_einstein.pdf](site-archive/physics/the_meaning_of_relativity_5th_ed_Albert_einstein.pdf) (archive)
 
 ### Formal Sciences
 * Mathematics
